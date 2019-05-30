@@ -18,7 +18,7 @@ UniTimer is set to Normal mode and attempts to connect to an access point.  Unle
 # Detailed Steps
 
 ## 1. UniTimer in AP mode
-* Select AP Mode
+### 1.1 Select AP Mode
 * Start UniTimer
 * Press and hold the green button.  UniTimer will bypass wifi and bluetooth startup processes.
 * Navigate to the Options screen
@@ -26,7 +26,7 @@ UniTimer is set to Normal mode and attempts to connect to an access point.  Unle
 * Select "WiFi AP" and then "Save settings & restart"
 * UniTimer will restart in AP mode
 
-## Add access point credentials
+### 1.2 Add access point credentials
 * Using a mobile phone or other wifi device, set the wifi to connect to the UniTimer access point "UniTimerAP".  Note that it may take a while for the access point to be visible in the list of available wifi access points.
 * Once connected, use a web browser and connect to the UniTimer IP address: 192.168.4.1
 * From the opening web page select "System Settings"
@@ -34,7 +34,7 @@ UniTimer is set to Normal mode and attempts to connect to an access point.  Unle
   * Enter the SSID and password for the first access point to be used.  Then press "Submit"
   * Repeat for up to four more access points
 
-## Restart in Normal mode
+### 1.3 Restart in Normal mode
 * On UniTimer, navigate to the "Options" screen
 * On the SSID row, press the yellow button to select the access point to be used from the list.
 * Select "WIFI" to go to the Wifi setup screen
@@ -43,8 +43,8 @@ UniTimer is set to Normal mode and attempts to connect to an access point.  Unle
 
 ***
 
-# 2. UniTimer in Normal mode
-* Select Normal Mode
+## 2. UniTimer in Normal mode
+### 2.1 Select Normal Mode
 * Start UniTimer
 * Press and hold the green button.  UniTimer will bypass wifi and bluetooth startup processes.
 * Navigate to the Options screen
@@ -52,7 +52,7 @@ UniTimer is set to Normal mode and attempts to connect to an access point.  Unle
 * Select "WiFi Normal" and then "Save settings & restart"
 * UniTimer will restart in Normal mode
 
-## Use Configuration Manager
+### 2.2 Use Configuration Manager
 * when UniTimer restarts it will try to connect to an access point, eventually timing out
 * you will be give the options of:
 * Green button to ignore and proceed without wifi
@@ -78,14 +78,14 @@ UniTimer is set to Normal mode and attempts to connect to an access point.  Unle
     * UniTimer will then attempt to connect to the access point
     * Quickly turn on the device access point
 
-## Add Access point credentials
+### 2.3 Add Access point credentials
 * Once connected, use a web browser and connect to the IP address allocated to UniTimer.  This is shown on the UniTimer screen
 * From the opening web page select "System Settings"
 * On the settings page:
   * Enter the SSID and password for the first access point to be used.  Then press "Submit"
   * Repeat for up to four more access points
 
-## Restart in Normal mode with the access point selected
+### 2.4 Restart in Normal mode with the access point selected
 * On UniTimer, navigate to the "Options" screen
 * On the SSID row, press the yellow button to select the access point to be used from the list.
 * Restart UniTimer and it will connect to the selected access point
