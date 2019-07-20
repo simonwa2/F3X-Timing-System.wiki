@@ -1,7 +1,6 @@
 # Summary
-Version 1.0.3 introduces a new way to configure UniTimer wifi in Normal mode
 
-In Normal mode the unit needs to connect to a wifi access point (hot spot).  The access point may be provided by a mobile phone, dedicated wifi router or home wifi.  Once connected to an access point, another device on the wifi network can be used to browse to the UniTimer web pages.
+In Client mode the unit needs to connect to a wifi access point (hot spot).  The access point may be provided by a mobile phone, dedicated wifi router or home wifi.  Once connected to an access point, another device on the wifi network can be used to browse to the UniTimer web pages.
 
 To facilitate easy switching between different access points, e.g between home router and mobile phone on the slope, UniTimer can be configured with the credentials for up to five access points.
 
@@ -10,8 +9,8 @@ To configure connections to access points, two methods can be used:
 ## 1. UniTimer in AP mode.
 UniTimer is set to AP mode.  A phone or other device is then connected to the UniTimer's wifi (UniTimerAP).  By browsing to the UniTimer Settings web page, the access points to be used can be set.
 
-## 2. UniTimer in Normal mode.
-UniTimer is set to Normal mode and attempts to connect to an access point.  Unless the access point has already been configured in UniTimer, the unit will fail to connect.  It can then be placed into wifi configuration mode which starts a special form of AP mode.  From there, the access point can be selected and the password entered.  The unit will then connect to the access point and a browser can be used to then acecss the Settings page.
+## 2. UniTimer in Client mode.
+UniTimer is set to Client mode and attempts to connect to an access point.  Unless the access point has already been configured in UniTimer, the unit will fail to connect.  It can then be placed into wifi configuration mode which starts a special form of AP mode.  From there, the access point can be selected and the password entered.  The unit will then connect to the access point and a browser can be used to then access the Settings page.
 
 ***
 
@@ -34,22 +33,22 @@ UniTimer is set to Normal mode and attempts to connect to an access point.  Unle
   * Enter the SSID and password for the first access point to be used.  Then press "Submit"
   * Repeat for up to four more access points
 
-### 1.3 Restart in Normal mode
+### 1.3 Restart in Client mode
 * On UniTimer, navigate to the "Options" screen
 * On the SSID row, press the yellow button to select the access point to be used from the list.
 * Select "WIFI" to go to the Wifi setup screen
-* Select Wifi Normal and then "Save settings & restart"
+* Select Wifi Client and then "Save settings & restart"
 * UniTimer will restart and connect to the selected access point
 
 ***
 
-## 2. UniTimer in Normal mode
-### 2.1 Select Normal Mode
+## 2. UniTimer in Client mode
+### 2.1 Select Client Mode
 * Start UniTimer
 * Press and hold the green button.  UniTimer will bypass wifi and bluetooth startup processes.
 * Navigate to the Options screen
 * Select "WiFi" to go to the WiFi page
-* Select "WiFi Normal" and then "Save settings & restart"
+* Select "WiFi Client " and then "Save settings & restart"
 * UniTimer will restart in Normal mode
 
 ### 2.2 Use Configuration Manager
@@ -85,7 +84,7 @@ UniTimer is set to Normal mode and attempts to connect to an access point.  Unle
   * Enter the SSID and password for the first access point to be used.  Then press "Submit"
   * Repeat for up to four more access points
 
-### 2.4 Restart in Normal mode with the access point selected
+### 2.4 Restart in Client mode with the access point selected
 * On UniTimer, navigate to the "Options" screen
 * On the SSID row, press the yellow button to select the access point to be used from the list.
 * Restart UniTimer and it will connect to the selected access point
