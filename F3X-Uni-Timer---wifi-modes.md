@@ -1,10 +1,10 @@
 # Uni-Timer Wifi Modes
 Uni-Timer has three wifi modes:
-* Normal - it connects to an access point / hotspot
+* Client - it connects to an access point / hotspot
 * AP Mode - it provides it's own access point
 * Off - wifi is switched off
 
-## Uni-Timer in normal wifi mode
+## Uni-Timer in Client wifi mode
 Uni-Timer connects to an access point.  This could be a mobile router or a phone acting as a hotspot
 
 ![](https://github.com/simonwa2/F3X-Timing-System/blob/master/images/UniTimer_normal_wifi_mode1.png)
