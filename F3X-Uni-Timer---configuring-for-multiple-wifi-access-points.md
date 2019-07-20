@@ -49,7 +49,7 @@ UniTimer is set to Client mode and attempts to connect to an access point.  Unle
 * Navigate to the Options screen
 * Select "WiFi" to go to the WiFi page
 * Select "WiFi Client " and then "Save settings & restart"
-* UniTimer will restart in Normal mode
+* UniTimer will restart in Client mode
 
 ### 2.2 Use Configuration Manager
 * when UniTimer restarts it will try to connect to an access point, eventually timing out
