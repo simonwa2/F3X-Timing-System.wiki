@@ -27,16 +27,38 @@ On the Events Page:
 * Select "Load" and the event will be loaded to the unit
 * If rounds had been created in F3XVault, then the option to download them will be given
 
+***
 # Delete an Event
 
+***
 # Add a penalty
-
+* During the flight.  Select Penalty and then OK.  This will add a 100 point penalty each time it is used.
+* From the Rounds screen. Select either -Pen or +Pen.
+***
 # Change the flight order
+The flight order is set when you create rounds.  The system will use the order from the last round created, or if it's teh first round then the order that the pilots were added.  You can change the order in several ways:
+* Manually. Select the pilot to move then use the UP or DN buttons to move the pilot through the flight order
+* Random.  Select Random to create a random flight order
+* Rotate 2.  Rotates the flight order by two pilots.  Used in the USA to assist with manning the bases.
 
+***
+# Fly out of order
+The flight order is set when the system generate rounds.  But you can jump to any flight if it has to be flown out of order:
+
+**From the Flight screen:**
+* Use the left (<<) and right (>>) arrows to skip through the flight order
+
+**From the Rounds screen:**
+* Select the round and flight that should be flown and then select Run
+
+***
 # Add a pilot to an event at the slope
 
+***
 # Save results to F3XVault
 
+***
 # Create new rounds
 
+***
 # Connect an Anemometer
