@@ -5,6 +5,8 @@ Connection is via a 6 pin mini DIN plug:
 
 ![](https://github.com/simonwa2/F3X-Timing-System/blob/master/images/Mini_DIN_6_Connector.jpg)
 
+_**Be careful to connect to the correct pins for your anemometer type.  An incorrect connection may damage the anemometer or the CD unit.**_
+
 ## Davis 6410
 
 https://www.davisinstruments.com/product_documents/weather/spec_sheets/6410_SS.pdf
@@ -27,7 +29,7 @@ https://www.peetbros.com/shop/custom.aspx?recid=14
 
 ## CD Unit Configuration
 
-With the anemometer plugged into the CD unit, it should be enabled from the System Settings menu.  Under Anemometer select "Internal Davis" or "Internal Peet".  Also delect the units to use for wind speed (m/s, kph, knots, or mph) and the averaging time for displaying speed and direction.  Long averaging times smooth out the readings.
+With the anemometer plugged into the CD unit, it should be enabled from the System Settings menu.  Under Anemometer select "Internal Davis" or "Internal Peet".  Also select the units to use for wind speed (m/s, kph, knots, or mph) and the averaging time for displaying speed and direction.  Long averaging times smooth out the readings.
 
 The CD unit monitors the wind speed and direction and reports against the FAI standards for F3F contests.  An alarm is raised if the wind exceeds the FAI limits.
 
